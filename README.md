@@ -4,4 +4,4 @@
 
 An interactive quiz game built using HTML, CSS and JavaScript.
 
-🚀 [Live Demo](https://yashit11.github.io/html-css-and-js-mini-projects/)
+⭐ Project 1       -->       🚀 [Live Demo](https://yashit11.github.io/html-css-and-js-mini-projects/)
