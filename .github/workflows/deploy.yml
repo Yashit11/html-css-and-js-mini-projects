@@ -1,4 +1,5 @@
-﻿name: Deploy Mini Projects
+
+name: Deploy Mini Projects
 
 on:
   push:
@@ -11,7 +12,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
+  group: pages
   cancel-in-progress: true
 
 jobs:
@@ -28,7 +29,7 @@ jobs:
       - name: Upload Projects
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: .
 
       - name: Deploy
         id: deployment
