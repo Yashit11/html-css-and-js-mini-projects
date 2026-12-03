@@ -1,5 +1,4 @@
-
-name: Deploy Quiz Game
+﻿name: Deploy Mini Projects
 
 on:
   push:
@@ -26,10 +25,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Upload Quiz Game
+      - name: Upload Projects
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './quiz game'
+          path: '.'
 
       - name: Deploy
         id: deployment
